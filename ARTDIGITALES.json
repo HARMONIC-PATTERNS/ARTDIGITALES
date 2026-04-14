@@ -1,0 +1,419 @@
+{
+  "metadata": {
+    "pais": "México",
+    "version": "1.0",
+    "periodo": "2016-2026",
+    "fuentes_principales": [
+      "Ley del Impuesto Sobre la Renta (LISR)",
+      "Código Fiscal de la Federación (CFF)",
+      "Resolución Miscelánea Fiscal (RMF)",
+      "Decretos DOF",
+      "Criterios SAT",
+      "Normativa sobre activos virtuales"
+    ],
+    "nivel": "gubernamental_avanzado"
+  },
+  "regimenes": {
+    "personas_fisicas": {
+      "descripcion": "Sujetos contribuyentes individuales que perciben ingresos en territorio nacional o del extranjero conforme a la LISR.",
+      "articulos_relevantes": [
+        {
+          "ley": "LISR",
+          "articulo": 90,
+          "titulo": "Ingresos acumulables",
+          "descripcion": "Las personas físicas están obligadas al pago del ISR por todos sus ingresos en efectivo, bienes, crédito o servicios, incluyendo los derivados de la enajenación de bienes, independientemente de la ubicación de la fuente de riqueza."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 119,
+          "titulo": "Ingresos por enajenación de bienes",
+          "descripcion": "Se consideran ingresos por enajenación de bienes los que deriven de la transmisión de propiedad, aun cuando se realicen a crédito, incluyendo adjudicaciones, aportaciones a sociedades y cualquier acto que transmita dominio."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 120,
+          "titulo": "Determinación de la ganancia",
+          "descripcion": "La ganancia se determina disminuyendo del ingreso obtenido el costo comprobado de adquisición actualizado, así como las deducciones autorizadas directamente relacionadas con la operación."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 121,
+          "titulo": "Costo comprobado de adquisición",
+          "descripcion": "Incluye el precio de adquisición, inversiones en construcciones, mejoras, gastos notariales, impuestos y derechos, actualizado conforme a factores de inflación publicados por el SAT."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 122,
+          "titulo": "Deducciones autorizadas",
+          "descripcion": "Se podrán deducir gastos notariales, avalúos, comisiones, y otros estrictamente indispensables para la operación de enajenación."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 126,
+          "titulo": "Pago provisional en inmuebles",
+          "descripcion": "Se efectuará pago provisional aplicando la tarifa del artículo 96 sobre la ganancia dividida entre años de tenencia (máximo 20 años), multiplicando el resultado por el mismo número de años."
+        },
+        {
+          "ley": "IVA",
+          "articulo": 1,
+          "titulo": "Objeto del impuesto",
+          "descripcion": "Están obligadas al pago del IVA las personas físicas que en territorio nacional enajenen bienes, presten servicios independientes, otorguen el uso o goce temporal de bienes o importen bienes o servicios."
+        },
+        {
+          "ley": "IVA",
+          "articulo": 8,
+          "titulo": "Definición de enajenación",
+          "descripcion": "Se entiende por enajenación toda transmisión de propiedad, aun cuando se realice a título gratuito, incluyendo adjudicaciones y aportaciones a sociedades."
+        },
+        {
+          "ley": "IVA",
+          "articulo": 11,
+          "titulo": "Momento de causación",
+          "descripcion": "El impuesto se causa cuando se cobren efectivamente las contraprestaciones y sobre el monto de cada una de ellas."
+        },
+        {
+          "ley": "CFF",
+          "articulo": 14,
+          "titulo": "Concepto de enajenación",
+          "descripcion": "Se considera enajenación toda transmisión de propiedad, aun en la que el enajenante se reserve el dominio del bien, incluyendo adjudicaciones, aportaciones a sociedades y fideicomisos."
+        },
+        {
+          "ley": "CFF",
+          "articulo": 29,
+          "titulo": "Comprobantes fiscales digitales",
+          "descripcion": "Los contribuyentes deberán expedir CFDI por los actos o actividades que realicen, incluyendo la enajenación de bienes, cumpliendo requisitos técnicos establecidos por el SAT."
+        },
+        {
+          "ley": "RMF",
+          "articulo": "2.7.1.32",
+          "titulo": "Expedición de CFDI",
+          "descripcion": "Establece reglas para la emisión de CFDI en operaciones de enajenación de bienes, incluyendo requisitos de validación, timbrado y almacenamiento."
+        }
+      ]
+    },
+    "personas_morales": {
+      "descripcion": "Entidades jurídicas constituidas conforme a leyes mexicanas que realizan actividades económicas.",
+      "articulos_relevantes": [
+        {
+          "ley": "LISR",
+          "articulo": 16,
+          "titulo": "Ingresos acumulables",
+          "descripcion": "Las personas morales acumularán la totalidad de los ingresos obtenidos, incluyendo los derivados de la enajenación de bienes en territorio nacional o en el extranjero."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 18,
+          "titulo": "Momento de acumulación",
+          "descripcion": "Los ingresos se consideran acumulables cuando se expida el comprobante fiscal, se entregue el bien o se cobre total o parcialmente el precio."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 19,
+          "titulo": "Ganancia por enajenación",
+          "descripcion": "La ganancia se determina restando del ingreso acumulable el costo fiscal del bien conforme a las disposiciones de la ley."
+        },
+        {
+          "ley": "LISR",
+          "articulo": 31,
+          "titulo": "Costo de lo vendido",
+          "descripcion": "Regula la deducción del costo de los bienes enajenados, considerando inventarios y métodos autorizados."
+        },
+        {
+          "ley": "IVA",
+          "articulo": 1,
+          "titulo": "Sujetos obligados",
+          "descripcion": "Las personas morales que enajenen bienes en territorio nacional están obligadas al pago del IVA."
+        },
+        {
+          "ley": "IVA",
+          "articulo": 5,
+          "titulo": "Acreditamiento",
+          "descripcion": "Permite acreditar el IVA trasladado al contribuyente contra el IVA causado en sus operaciones."
+        },
+        {
+          "ley": "IEPS",
+          "articulo": 2,
+          "titulo": "Objeto del impuesto",
+          "descripcion": "Se causa IEPS en la enajenación de bienes específicos como combustibles, alcohol, tabaco y bebidas energéticas conforme a tasas establecidas."
+        },
+        {
+          "ley": "CFF",
+          "articulo": 14,
+          "titulo": "Enajenación",
+          "descripcion": "Define jurídicamente la transmisión de propiedad para efectos fiscales."
+        },
+        {
+          "ley": "CFF",
+          "articulo": 29,
+          "titulo": "CFDI",
+          "descripcion": "Obligación de emitir comprobantes fiscales por enajenación."
+        }
+      ]
+    },
+    "resico": {
+      "descripcion": "Régimen Simplificado de Confianza implementado a partir de 2022 para facilitar el cumplimiento fiscal.",
+      "fundamento_legal": "LISR Título IV Capítulo II Sección IV",
+      "articulos_relevantes": [
+        {
+          "ley": "LISR",
+          "articulo": "113-E",
+          "titulo": "Sujetos RESICO",
+          "descripcion": "Personas físicas con ingresos menores a 3.5 millones que realicen actividades empresariales incluyendo enajenación de bienes."
+        },
+        {
+          "ley": "LISR",
+          "articulo": "113-F",
+          "titulo": "Determinación del ISR",
+          "descripcion": "El ISR se calcula aplicando tasas reducidas sobre ingresos efectivamente cobrados sin deducciones."
+        },
+        {
+          "ley": "LISR",
+          "articulo": "113-H",
+          "titulo": "Exclusión",
+          "descripcion": "Se pierde el régimen por incumplimiento o exceso de ingresos."
+        },
+        {
+          "ley": "IVA",
+          "articulo": 1,
+          "titulo": "IVA en RESICO",
+          "descripcion": "La enajenación de bienes en RESICO genera IVA conforme a la ley general del impuesto."
+        },
+        {
+          "ley": "CFF",
+          "articulo": 14,
+          "titulo": "Enajenación",
+          "descripcion": "Aplicable para definir actos en RESICO."
+        }
+      ],
+      "convivencia_regimenes": {
+        "permitidos": [
+          {
+            "tipo": "sueldos_y_salarios",
+            "descripcion": "Compatible siempre que no se exceda el límite global de ingresos."
+          }
+        ],
+        "no_permitidos": [
+          {
+            "tipo": "socio_persona_moral",
+            "descripcion": "Incompatible con RESICO."
+          }
+        ]
+      }
+    },
+    "subsidio_empleo": {
+      "descripcion": "Mecanismo fiscal para disminuir la carga tributaria de trabajadores con ingresos bajos.",
+      "fundamento": "Decreto de Subsidio para el Empleo",
+      "articulos_relevantes": [
+        {
+          "ley": "Decreto",
+          "articulo": "Único",
+          "titulo": "Subsidio para el empleo",
+          "descripcion": "Otorga un subsidio mensual contra el ISR retenido, determinado con base en tablas publicadas por el SAT y actualizado conforme a la UMA."
+        }
+      ],
+      "periodos": [
+        {
+          "anio": 2016,
+          "estatus": "vigente"
+        },
+        {
+          "anio": 2024,
+          "estatus": "reformado",
+          "detalle": "Cálculo basado en UMA con montos actualizados."
+        }
+      ]
+    },
+    "criptomonedas": {
+      "descripcion": "Tratamiento fiscal de activos virtuales conforme a interpretación del SAT y criterios técnicos.",
+      "base_legal": [
+        "LISR",
+        "CFF",
+        "Ley Fintech"
+      ],
+      "tratamiento": {
+        "tipo_ingreso": "enajenacion_bienes",
+        "acumulacion": "ingreso_gravable",
+        "iva": "puede_aplicar_en_intermediacion"
+      },
+      "criterios": [
+        {
+          "descripcion": "Las criptomonedas se consideran activos cuya enajenación genera ISR y puede generar IVA en servicios de intermediación."
+        }
+      ],
+      "clasificacion_operaciones": [
+        {
+          "tipo": "enajenacion_directa",
+          "descripcion": "Venta de criptomonedas a cambio de moneda de curso legal; genera ingreso acumulable para ISR."
+        },
+        {
+          "tipo": "intercambio_cripto_a_cripto",
+          "descripcion": "El intercambio entre criptomonedas constituye una enajenación para efectos fiscales, generando un evento acumulable aun sin flujo en moneda fiat."
+        },
+        {
+          "tipo": "intermediacion",
+          "descripcion": "Operaciones realizadas a través de exchanges o plataformas digitales pueden generar comisiones sujetas a IVA."
+        },
+        {
+          "tipo": "mineria",
+          "descripcion": "La obtención de criptomonedas mediante minería puede considerarse ingreso acumulable bajo actividad empresarial."
+        }
+      ],
+      "momento_acumulacion": {
+        "criterio_general": "Se reconoce el ingreso cuando se realiza la enajenación o intercambio del activo virtual.",
+        "detalle": "Incluye operaciones donde exista conversión, permuta o disposición del activo, aun cuando no exista flujo de efectivo en moneda nacional."
+      },
+      "eventos_gravados": [
+        {
+          "evento": "venta",
+          "descripcion": "Transmisión de criptomonedas a cambio de dinero."
+        },
+        {
+          "evento": "permuta",
+          "descripcion": "Intercambio entre criptomonedas considerado enajenación."
+        },
+        {
+          "evento": "uso_como_pago",
+          "descripcion": "Uso de criptomonedas para adquirir bienes o servicios genera enajenación."
+        }
+      ],
+      "iva_intermediacion_detalle": {
+        "aplicacion": "servicios_digitales",
+        "descripcion": "Las plataformas de intercambio pueden prestar servicios digitales sujetos a IVA sobre comisiones.",
+        "elementos": [
+          "exchange",
+          "broker",
+          "plataforma_digital"
+        ]
+      },
+      "naturaleza_juridica": {
+        "clasificacion": "activo_intangible",
+        "descripcion": "No se consideran moneda de curso legal, sino bienes susceptibles de enajenación conforme a criterios fiscales."
+      },
+      "referencia": "https://auren.com/mx/blog/aspectos-fiscales-y-contables-de-las-criptomonedas/"
+    }
+  },
+  "linea_tiempo": {
+    "2016-2021": {
+      "caracteristicas": [
+        "Régimen tradicional enajenación",
+        "Cálculo con deducciones"
+      ]
+    },
+    "2022-2026": {
+      "caracteristicas": [
+        "RESICO sin deducciones",
+        "Fiscalización digital CFDI"
+      ]
+    }
+  },
+  "cumplimiento": {
+    "obligaciones_generales": [
+      "Inscripción RFC",
+      "Emisión CFDI",
+      "Declaraciones periódicas"
+    ],
+    "autoridad": "SAT",
+    "normativa": "CFF",
+    "validaciones_motor_fiscal": {
+      "descripcion": "Conjunto de reglas automatizadas para validar cumplimiento fiscal en operaciones de enajenación de bienes y activos virtuales.",
+      "reglas": [
+        {
+          "id": "VAL_001",
+          "ambito": "personas_fisicas",
+          "descripcion": "Validar acumulación total de ingresos por enajenación",
+          "condicion": "ingresos_enajenacion >= 0",
+          "accion": "acumular_isr",
+          "fundamento": ["LISR Art. 90", "LISR Art. 119"]
+        },
+        {
+          "id": "VAL_002",
+          "ambito": "personas_fisicas",
+          "descripcion": "Validar determinación correcta de ganancia",
+          "condicion": "ganancia = ingreso - costo_actualizado - deducciones",
+          "accion": "calculo_valido",
+          "fundamento": ["LISR Art. 120", "LISR Art. 121", "LISR Art. 122"]
+        },
+        {
+          "id": "VAL_003",
+          "ambito": "personas_morales",
+          "descripcion": "Validar acumulación de ingresos por enajenación",
+          "condicion": "ingreso_acumulable == comprobante_emitido || cobro_realizado",
+          "accion": "acumular_isr",
+          "fundamento": ["LISR Art. 16", "LISR Art. 18"]
+        },
+        {
+          "id": "VAL_004",
+          "ambito": "personas_morales",
+          "descripcion": "Validar costo de lo vendido",
+          "condicion": "costo_ventas != null",
+          "accion": "permitir_deduccion",
+          "fundamento": ["LISR Art. 31"]
+        },
+        {
+          "id": "VAL_005",
+          "ambito": "iva_general",
+          "descripcion": "Validar causación de IVA en enajenación",
+          "condicion": "tipo_operacion == enajenacion && ingreso_cobrado == true",
+          "accion": "causar_iva",
+          "fundamento": ["IVA Art. 1", "IVA Art. 11"]
+        },
+        {
+          "id": "VAL_006",
+          "ambito": "cfdi",
+          "descripcion": "Validar emisión obligatoria de CFDI",
+          "condicion": "operacion_realizada == true",
+          "accion": "emitir_cfdi",
+          "fundamento": ["CFF Art. 29", "RMF 2.7.1.32"]
+        },
+        {
+          "id": "VAL_007",
+          "ambito": "resico",
+          "descripcion": "Validar límite de ingresos RESICO",
+          "condicion": "ingresos_anuales <= 3500000",
+          "accion": "mantener_regimen",
+          "fundamento": ["LISR Art. 113-E"]
+        },
+        {
+          "id": "VAL_008",
+          "ambito": "resico",
+          "descripcion": "Validar cálculo ISR sin deducciones",
+          "condicion": "deducciones == 0",
+          "accion": "calcular_tasa_directa",
+          "fundamento": ["LISR Art. 113-F"]
+        },
+        {
+          "id": "VAL_009",
+          "ambito": "resico",
+          "descripcion": "Validar exclusión por incumplimiento",
+          "condicion": "cfdi_emitidos == false || declaraciones == false",
+          "accion": "expulsar_regimen",
+          "fundamento": ["LISR Art. 113-H"]
+        },
+        {
+          "id": "VAL_010",
+          "ambito": "criptomonedas",
+          "descripcion": "Validar evento de enajenación en activos virtuales",
+          "condicion": "tipo_operacion in [venta, permuta, uso]",
+          "accion": "generar_ingreso_isr",
+          "fundamento": ["CFF Art. 14"]
+        },
+        {
+          "id": "VAL_011",
+          "ambito": "criptomonedas",
+          "descripcion": "Validar intercambio cripto-cripto como evento gravado",
+          "condicion": "operacion == intercambio",
+          "accion": "tratar_como_enajenacion",
+          "fundamento": ["Criterio SAT", "Interpretación fiscal"]
+        },
+        {
+          "id": "VAL_012",
+          "ambito": "criptomonedas",
+          "descripcion": "Validar IVA en servicios de intermediación",
+          "condicion": "tipo_servicio == intermediacion",
+          "accion": "causar_iva_comision",
+          "fundamento": ["IVA Art. 1"]
+        }
+      ]
+    }
+  }
+}
